@@ -104,10 +104,6 @@ src/three/               3D hall (react-three-fiber)
 src/ui/                  landing, planner, guest view
 ```
 
-## Built with AI assistance
-
-Claude Code (Anthropic) was used as an AI pair-programmer throughout this project: architecture, solver, 3D scene, UI and AWS infrastructure.
-
 ## Credits and licences
 
 React, three.js, @react-three/fiber and drei, postprocessing, zustand, Motion, lucide-react and Tailwind CSS (all MIT). AWS Amplify, AWS CDK and the AWS SDK for JavaScript (Apache-2.0). Fonts: Fraunces and Inter (SIL OFL), via Google Fonts.
